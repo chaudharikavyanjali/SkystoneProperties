@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SkyStone Dark + Blue Luxury Palette -->
+    <color name="bg_surface">#0b1421</color>
+    <color name="surface_container_lowest">#060e1b</color>
+    <color name="surface_container_low">#131c29</color>
+    <color name="surface_container">#18202e</color>
+    <color name="surface_container_high">#222a38</color>
+    <color name="surface_container_highest">#2d3544</color>
+
+    <color name="primary_blue">#2563eb</color>
+    <color name="primary_light">#b4c5ff</color>
+    <color name="secondary_blue">#adc6ff</color>
+    <color name="on_primary">#002a78</color>
+    <color name="on_primary_container">#eeefff</color>
+
+    <color name="tertiary_green">#4edea3</color>
+    <color name="tertiary_container">#007d55</color>
+    <color name="on_tertiary_container">#bdffdb</color>
+
+    <color name="on_surface">#dae3f6</color>
+    <color name="on_surface_variant">#c3c6d7</color>
+    <color name="outline_color">#8d90a0</color>
+    <color name="outline_variant">#434655</color>
+
+    <color name="error_red">#ffb4ab</color>
+    <color name="error_container">#93000a</color>
+    
+    <color name="transparent">#00000000</color>
+    <color name="glass_border">#252563eb</color>
+    <color name="glass_scrim">#b0060e1b</color>
+</resources>
