@@ -1,9 +1,0 @@
-<resources>
-    <string name="app_name">SkyStone Properties</string>
-    <string name="pune_premier_real_estate">PUNE\'S PREMIER REAL ESTATE</string>
-    <string name="pune">PUNE</string>
-    <string name="nav_explore">Explore</string>
-    <string name="nav_locations">Locations</string>
-    <string name="nav_agent_portal">Agent Portal</string>
-    <string name="nav_contact">Contact</string>
-</resources>
