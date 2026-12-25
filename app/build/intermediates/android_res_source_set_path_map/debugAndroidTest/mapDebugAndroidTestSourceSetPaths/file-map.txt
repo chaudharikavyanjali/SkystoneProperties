@@ -1,0 +1,5 @@
+com.example.skystoneproperties.test.app-updated_navigation_xml-0 C:\Users\hp\AndroidStudioProjects\SkystoneProperties\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.skystoneproperties.test.app-packageDebugAndroidTestResources-1 C:\Users\hp\AndroidStudioProjects\SkystoneProperties\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
+com.example.skystoneproperties.test.app-packageDebugAndroidTestResources-2 C:\Users\hp\AndroidStudioProjects\SkystoneProperties\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
+com.example.skystoneproperties.test.app-debugAndroidTest-3 C:\Users\hp\AndroidStudioProjects\SkystoneProperties\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
+gradleHome-0 C:\Users\hp\.gradle
